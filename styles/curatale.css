@@ -165,20 +165,20 @@ html.theme-curatale-games body::before {
 html.theme-curatale-film body::before {
   background:
     linear-gradient(180deg, rgba(4, 9, 16, 0.08) 0%, rgba(4, 9, 16, 0.20) 100%),
-    url('/backgrounds/bg-curatale-film.jpg') center / cover no-repeat #050e14;
+    url('/backgrounds/bg-curatale-film.webp') center / cover no-repeat #050e14;
 }
 
 html.theme-curatale-social body::before {
   background:
     radial-gradient(circle at 78% 16%, rgba(255, 255, 255, 0.12), transparent 34%),
     linear-gradient(180deg, rgba(4, 9, 16, 0.14), rgba(4, 9, 16, 0.42)),
-    url('/backgrounds/bg-curatale-social.jpg') center / cover no-repeat #050e14;
+    url('/backgrounds/bg-curatale-social.webp') center / cover no-repeat #050e14;
 }
 
 html.theme-curatale-music body::before {
   background:
     linear-gradient(180deg, rgba(30, 4, 8, 0.08), rgba(19, 3, 6, 0.4)),
-    url('/backgrounds/bg-curatale-music.jpg') center / cover no-repeat #050e14;
+    url('/backgrounds/bg-curatale-music.webp') center / cover no-repeat #050e14;
 }
 
 html.theme-curatale-music .sidebar {
